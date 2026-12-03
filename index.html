@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BoxFanFan — Jim's Box Fan Fan Club</title>
+  <meta name="description" content="The world's #1 (and only) fan club for one man's box fan. Featuring a box fan sound machine that keeps running when your phone is locked.">
+  <meta name="theme-color" content="#0e1828">
+  <meta property="og:title" content="BoxFanFan.com">
+  <meta property="og:description" content="Jim can't sleep without his box fan. Now neither can you.">
+  <meta property="og:image" content="img/og.png">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="BoxFanFan">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#machine">Skip to the fan</a>
+
+  <header class="topbar">
+    <a class="logo" href="#top" aria-label="BoxFanFan home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#mini-fan"/></svg>
+      <span>BoxFan<em>Fan</em></span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#facts">Facts</a>
+      <a href="#fandeath">Fan Death</a>
+      <a href="#buy">Buy One</a>
+      <a href="#jim">Jim</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO + SOUND MACHINE ============ -->
+    <section class="hero" id="machine">
+      <div class="hero-copy">
+        <p class="kicker">The official fan club of one man's box fan</p>
+        <h1>Jim can't sleep without his box fan.<br><span>Now neither can you.</span></h1>
+        <p class="lede">A 20-inch, three-speed, zero-features sound machine, lovingly recreated for the web. Turn the dial, lock your phone, and drift off like a man who has packed an appliance in his carry-on.</p>
+      </div>
+
+      <div class="machine">
+        <button class="fan-wrap" id="fanToggle" aria-label="Turn fan on or off">
+          <svg class="fan" viewBox="0 0 400 420" role="img" aria-labelledby="fanTitle">
+            <title id="fanTitle">A beige 20-inch box fan</title>
+            <defs>
+              <linearGradient id="housing" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f3e8cf"/>
+                <stop offset="1" stop-color="#d7c49d"/>
+              </linearGradient>
+              <radialGradient id="well" cx=".5" cy=".5" r=".5">
+                <stop offset=".6" stop-color="#16233a"/>
+                <stop offset="1" stop-color="#0a1220"/>
+              </radialGradient>
+              <linearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#bfe6e1"/>
+                <stop offset="1" stop-color="#7fb8b2"/>
+              </linearGradient>
+              <radialGradient id="knobG" cx=".35" cy=".3" r=".8">
+                <stop offset="0" stop-color="#fff7e6"/>
+                <stop offset="1" stop-color="#bfa97c"/>
+              </radialGradient>
+              <g id="mini-fan">
+                <rect x="2" y="2" width="28" height="28" rx="5" fill="#e9dcc0"/>
+                <circle cx="16" cy="16" r="11" fill="#0e1828"/>
+                <g fill="#9fd6cf">
+                  <path d="M16 16c-3-4-2-8 1-9 2 2 1 6-1 9z"/>
+                  <path d="M16 16c-3-4-2-8 1-9 2 2 1 6-1 9z" transform="rotate(72 16 16)"/>
+                  <path d="M16 16c-3-4-2-8 1-9 2 2 1 6-1 9z" transform="rotate(144 16 16)"/>
+                  <path d="M16 16c-3-4-2-8 1-9 2 2 1 6-1 9z" transform="rotate(216 16 16)"/>
+                  <path d="M16 16c-3-4-2-8 1-9 2 2 1 6-1 9z" transform="rotate(288 16 16)"/>
+                </g>
+                <circle cx="16" cy="16" r="2.4" fill="#e9dcc0"/>
+              </g>
+            </defs>
+
+            <!-- handle -->
+            <rect x="150" y="2" width="100" height="34" rx="14" fill="#cdb98f"/>
+            <rect x="165" y="10" width="70" height="16" rx="8" fill="#0e1828"/>
+            <!-- housing -->
+            <rect x="8" y="20" width="384" height="392" rx="30" fill="url(#housing)"/>
+            <rect x="8" y="20" width="384" height="392" rx="30" fill="none" stroke="#b9a57c" stroke-width="3"/>
+            <circle cx="200" cy="222" r="170" fill="url(#well)"/>
+
+            <!-- blades -->
+            <circle id="ghost" cx="200" cy="222" r="150" fill="#9fd6cf" opacity="0"/>
+            <g id="blades">
+              <g id="bladeSet" fill="url(#blade)" stroke="#5f948e" stroke-width="1.5">
+                <path d="M200 222 C 168 172, 150 110, 182 72 C 228 66, 250 120, 200 222 Z"/>
+                <path d="M200 222 C 168 172, 150 110, 182 72 C 228 66, 250 120, 200 222 Z" transform="rotate(72 200 222)"/>
+                <path d="M200 222 C 168 172, 150 110, 182 72 C 228 66, 250 120, 200 222 Z" transform="rotate(144 200 222)"/>
+                <path d="M200 222 C 168 172, 150 110, 182 72 C 228 66, 250 120, 200 222 Z" transform="rotate(216 200 222)"/>
+                <path d="M200 222 C 168 172, 150 110, 182 72 C 228 66, 250 120, 200 222 Z" transform="rotate(288 200 222)"/>
+              </g>
+            </g>
+
+            <!-- grille -->
+            <g fill="none" stroke="#e9dcc0" stroke-opacity=".55" stroke-width="2.2">
+              <circle cx="200" cy="222" r="164"/>
+              <circle cx="200" cy="222" r="146"/>
+              <circle cx="200" cy="222" r="128"/>
+              <circle cx="200" cy="222" r="110"/>
+              <circle cx="200" cy="222" r="92"/>
+              <circle cx="200" cy="222" r="74"/>
+              <circle cx="200" cy="222" r="56"/>
+            </g>
+            <g id="spokes" stroke="#e9dcc0" stroke-opacity=".45" stroke-width="2"></g>
+
+            <!-- hub badge -->
+            <circle cx="200" cy="222" r="40" fill="#e9dcc0" stroke="#b9a57c" stroke-width="3"/>
+            <text x="200" y="217" text-anchor="middle" class="badge-top">JIM-AIRE</text>
+            <text x="200" y="236" text-anchor="middle" class="badge-bot">20″ · 3-SPEED</text>
+
+            <!-- dial -->
+            <g class="dial-labels">
+              <text x="340" y="402" text-anchor="middle">0</text>
+              <text x="317" y="376" text-anchor="middle">1</text>
+              <text x="340" y="353" text-anchor="middle">2</text>
+              <text x="363" y="376" text-anchor="middle">3</text>
+            </g>
+            <g id="knob">
+              <circle cx="340" cy="372" r="13" fill="url(#knobG)" stroke="#9c8862" stroke-width="2"/>
+              <rect x="338" y="360" width="4" height="11" rx="2" fill="#6b5a3a"/>
+            </g>
+          </svg>
+          <span class="power-led" aria-hidden="true"></span>
+        </button>
+
+        <div class="controls">
+          <div class="speeds" role="radiogroup" aria-label="Fan speed">
+            <button role="radio" data-speed="off" aria-checked="true">Off</button>
+            <button role="radio" data-speed="low" aria-checked="false">1<small>Low</small></button>
+            <button role="radio" data-speed="medium" aria-checked="false">2<small>Med</small></button>
+            <button role="radio" data-speed="high" aria-checked="false">3<small>High</small></button>
+          </div>
+
+          <p class="status" id="status" aria-live="polite">Fan is off. Jim is awake. Somewhere, he is uneasy.</p>
+
+          <div class="timer">
+            <label for="timer">Fan Death Safety Timer™</label>
+            <select id="timer">
+              <option value="0" selected>Never (Jim Mode)</option>
+              <option value="30">30 minutes</option>
+              <option value="60">1 hour</option>
+              <option value="120">2 hours</option>
+              <option value="480">8 hours</option>
+            </select>
+            <span class="timer-left" id="timerLeft"></span>
+          </div>
+
+          <ul class="tips">
+            <li><strong>Lock-screen friendly.</strong> Keeps running when your phone is locked. Volume: use your phone's buttons.</li>
+            <li><strong>Add to Home Screen</strong> for an app-like fan you can never leave in a hotel.</li>
+            <li>On the lock screen, <em>⏭ next</em> turns the fan up and <em>⏮ previous</em> turns it down.</li>
+          </ul>
+          <p class="odometer">Fan odometer (this device): <span id="odo">0 minutes</span></p>
+        </div>
+      </div>
+      <audio id="audio" loop preload="none" playsinline></audio>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="band testimonials" aria-label="Testimonials">
+      <figure>
+        <blockquote>“We've been to fourteen states together. I've seen things. Mostly the ceiling of a Hampton Inn.”</blockquote>
+        <figcaption>— The Box Fan, Jim's primary</figcaption>
+      </figure>
+      <figure>
+        <blockquote>“He looks at me every night. He never turns me on.”</blockquote>
+        <figcaption>— A Ceiling Fan, Room 214</figcaption>
+      </figure>
+      <figure>
+        <blockquote>“He asked if we had a box fan. Then he asked again. At 11:48 PM he came back with a Walmart bag.”</blockquote>
+        <figcaption>— A Hotel Night Clerk</figcaption>
+      </figure>
+      <figure>
+        <blockquote>“Sir, is that… a fan? In your checked bag? Again?”</blockquote>
+        <figcaption>— Airport Security, repeatedly</figcaption>
+      </figure>
+    </section>
+
+    <!-- ============ FACTS ============ -->
+    <section class="section" id="facts">
+      <h2>Box Fan Facts</h2>
+      <p class="section-lede">Things Jim already knows, presented for the rest of us.</p>
+      <div class="facts" id="factGrid">
+        <article class="fact">
+          <span class="fact-num">01</span>
+          <h3>Fans cool people, not rooms.</h3>
+          <p>A fan doesn't lower the temperature at all. It speeds evaporation off your skin (and the motor actually adds a smidge of heat). Leaving it on in an empty room just cools the furniture's feelings.</p>
+        </article>
+        <article class="fact">
+          <span class="fact-num">02</span>
+          <h3>The noise is the point.</h3>
+          <p>Fan noise is broadband, steady sound: a lot of frequencies at once. That makes it great at masking the snoring, door slams, and ice machines that would otherwise wake a man up.</p>
+        </article>
+        <article class="fact">
+          <span class="fact-num">03</span>
+          <h3>Twenty inches is the standard.</h3>
+          <p>The classic box fan is a roughly 20″ square with three speeds and a dial. It has not meaningfully changed in decades, and Jim would like to keep it that way.</p>
+        </article>
+        <article class="fact">
+          <span class="fact-num">04</span>
+          <h3>A Jim invented the box fan air purifier.</h3>
+          <p>The <em>Corsi–Rosenthal Box</em> (2020) is a box fan with four furnace filters taped around it, and it really works as a cheap air purifier. It's named after Richard Corsi and <strong>Jim</strong> Rosenthal. Coincidence? Absolutely. But still.</p>
+        </article>
+        <article class="fact">
+          <span class="fact-num">05</span>
+          <h3>Window trick.</h3>
+          <p>On a cool night, a box fan in a window pointed <em>outward</em> pushes hot air out and pulls cooler air in through other open windows. Pointed inward, it just blows bugs at you.</p>
+        </article>
+        <article class="fact">
+          <span class="fact-num">06</span>
+          <h3>Cheap enough to abandon.</h3>
+          <p>A basic box fan costs about the same as two airport sandwiches, which is why so many end up "donated" to hotel rooms across America. Jim has a fan in more cities than some people have friends.</p>
+        </article>
+        <article class="fact">
+          <span class="fact-num">07</span>
+          <h3>It sips power.</h3>
+          <p>A typical box fan draws something in the neighborhood of 50–100 watts on high. Running one every night all year costs less than a nice dinner. A very small price for Jim's sanity.</p>
+        </article>
+        <article class="fact">
+          <span class="fact-num">08</span>
+          <h3>Dust it, please.</h3>
+          <p>The blades collect a felt-like coat of dust, which makes the fan louder and less effective. Pop the grille off a couple times a year. Jim: this one's for you.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ FAN DEATH ============ -->
+    <section class="section fandeath" id="fandeath">
+      <div class="fd-copy">
+        <h2>Korean Fan Death:<br><span>A Risk Jim Takes Nightly</span></h2>
+        <p>In South Korea there's a long-standing belief, known as <strong>fan death</strong> (선풍기 사망), that sleeping in a closed room with an electric fan running can kill you.</p>
+        <p>Proposed mechanisms have included hypothermia, the fan "using up" the oxygen, and carbon dioxide building up in a sealed room. None of them holds up: there's no good scientific evidence that fans kill anyone. The belief was mainstream enough that fans sold in Korea commonly came with <strong>shut-off timers</strong>, and a government consumer safety agency once even included it in a list of summer hazards.</p>
+        <p>Jim, meanwhile, has slept beside a running fan for thousands of consecutive nights. Scientists call this a "sample size of one." We call it <em>courage</em>.</p>
+      </div>
+
+      <form class="risk" id="riskForm">
+        <h3>Fan Death Risk Assessment</h3>
+        <p class="risk-sub">Answer honestly. Science is watching.</p>
+        <label><input type="checkbox" name="q"> The door is closed</label>
+        <label><input type="checkbox" name="q"> The windows are closed</label>
+        <label><input type="checkbox" name="q"> The fan is pointed directly at my face</label>
+        <label><input type="checkbox" name="q"> The fan is on HIGH</label>
+        <label><input type="checkbox" name="q"> I am Jim</label>
+        <button type="submit" class="btn">Calculate my risk</button>
+        <output id="riskOut" aria-live="polite"></output>
+      </form>
+    </section>
+
+    <!-- ============ BUY ============ -->
+    <section class="section" id="buy">
+      <h2>Emergency Box Fan Locator</h2>
+      <p class="section-lede">Arrived at the hotel. Unzipped the bag. No fan. Do not panic. (Panic a little.)</p>
+
+      <div class="buy">
+        <div class="buy-main">
+          <button class="btn btn-big" id="locate">
+            <span aria-hidden="true">📍</span> Find a box fan near me
+          </button>
+          <p class="buy-note" id="locateNote">Uses your location to open a map of nearby stores that sell box fans. Nothing is stored.</p>
+          <div class="threat" aria-live="polite">
+            <span>Current Fanless Threat Level:</span>
+            <strong id="threat">ELEVATED</strong>
+          </div>
+        </div>
+        <div class="buy-stores">
+          <h3>Or check the usual suspects</h3>
+          <ul class="stores">
+            <li><a href="https://www.walmart.com/search?q=box+fan" target="_blank" rel="noopener">Walmart<small>Open late. Jim's 11:48 PM go-to.</small></a></li>
+            <li><a href="https://www.target.com/s?searchTerm=box+fan" target="_blank" rel="noopener">Target<small>Came for a fan. Left with $140 of stuff.</small></a></li>
+            <li><a href="https://www.homedepot.com/s/box%20fan" target="_blank" rel="noopener">The Home Depot<small>Aisle of dreams.</small></a></li>
+            <li><a href="https://www.lowes.com/search?searchTerm=box+fan" target="_blank" rel="noopener">Lowe's<small>The other aisle of dreams.</small></a></li>
+            <li><a href="https://www.amazon.com/s?k=box+fan" target="_blank" rel="noopener">Amazon<small>Only if you're staying 2+ nights.</small></a></li>
+          </ul>
+          <p class="pro-tip"><strong>Pro tip:</strong> Stores sell out in heat waves and hide fans in winter. Ask an employee; check near the space heaters. And if a box fan truly cannot be had, the sound machine above is your bridge to morning.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JIM ============ -->
+    <section class="section jim" id="jim">
+      <h2>In Honor of Jim</h2>
+      <p class="section-lede">Packing list for a weekend trip, as prepared by Jim.</p>
+
+      <div class="jim-grid">
+        <ul class="checklist" id="checklist">
+          <li><label><input type="checkbox"> Toothbrush</label></li>
+          <li><label><input type="checkbox"> Phone charger</label></li>
+          <li><label><input type="checkbox"> Clean socks</label></li>
+          <li><label><input type="checkbox"> Wallet & ID</label></li>
+          <li class="locked"><label><input type="checkbox" checked id="fanCheck"> BOX FAN</label></li>
+          <li><label><input type="checkbox"> Backup plan if box fan is lost</label><span class="sub">(see: Walmart)</span></li>
+        </ul>
+
+        <div class="faq">
+          <h3>Frequently Asked Questions</h3>
+          <details>
+            <summary>Does Jim need the fan for the air or the sound?</summary>
+            <p>Yes.</p>
+          </details>
+          <details>
+            <summary>What about in winter?</summary>
+            <p>The fan stays on. Jim adds a blanket. This is not up for discussion.</p>
+          </details>
+          <details>
+            <summary>Has he tried a white noise app?</summary>
+            <p>We don't talk about that. (Although… you're using one right now. Shh.)</p>
+          </details>
+          <details>
+            <summary>Can a ceiling fan substitute?</summary>
+            <p>A ceiling fan is a different instrument entirely. You wouldn't ask a cellist to play the tuba.</p>
+          </details>
+          <details>
+            <summary>How many box fans has Jim owned?</summary>
+            <p>Classified. Several are believed to still be living in hotel rooms, quietly cooling strangers.</p>
+          </details>
+          <details>
+            <summary>Is this website a gift?</summary>
+            <p>Yes. Happy sleeping, Jim. May your blades spin true and your outlets always be within cord's reach.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>BoxFanFan.com</strong> · Est. for Jim</p>
+    <p class="fine">Not affiliated with any fan manufacturer. Fan death not included. No box fans were left behind in the making of this website (citation needed).</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
