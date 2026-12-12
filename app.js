@@ -123,7 +123,7 @@
     try {
       ms.metadata = new MediaMetadata({
         title: `Box Fan · Speed ${SPEEDS.indexOf(s)} (${LABEL[s]})`,
-        artist: "BoxFanFan.com",
+        artist: "OnlyBoxFan.com",
         album: "Jim's Sleep Sessions",
         artwork: [
           { src: "img/icon-512.png", sizes: "512x512", type: "image/png" },
@@ -254,6 +254,20 @@
       },
       { enableHighAccuracy: false, timeout: 8000, maximumAge: 600000 }
     );
+  });
+
+  // ---------- Subscribe (free, forever, to a fan) ----------
+  const subBtn = $("#subBtn"), subNote = $("#subNote");
+  const subMsgs = [
+    "Subscribed. You now have exclusive access to: the fan. Scroll up.",
+    "Unsubscribed. The fan doesn't mind. The fan is still on.",
+  ];
+  subBtn.addEventListener("click", () => {
+    const on = subBtn.getAttribute("aria-pressed") !== "true";
+    subBtn.setAttribute("aria-pressed", String(on));
+    subBtn.textContent = on ? "Subscribed ✓" : "Subscribe · $0.00/month";
+    subNote.textContent = subMsgs[on ? 0 : 1];
+    if (on && speed === "off") setSpeed("high");
   });
 
   // ---------- The box fan cannot be unchecked ----------

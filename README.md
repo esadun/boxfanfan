@@ -1,6 +1,6 @@
-# BoxFanFan.com
+# OnlyBoxFan.com
 
-The world's #1 (and only) fan club for Jim's box fan.
+Exclusive box fan content for one very specific subscriber: Jim.
 
 A static, no-build website:
 
@@ -28,12 +28,12 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-## Deploy to boxfanfan.com
+## Deploy to onlyboxfan.com
 
 Any static host works. With **GitHub Pages**:
 
 1. Repo Settings → Pages → Deploy from branch → pick the branch, `/ (root)`.
-2. Add a file named `CNAME` containing `boxfanfan.com`, or set the custom domain in the Pages settings.
+2. Add a file named `CNAME` containing `onlyboxfan.com`, or set the custom domain in the Pages settings.
 3. At your domain registrar, point the apex domain to GitHub Pages (A records `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`) and add a `www` CNAME to `<username>.github.io`.
 4. Tick "Enforce HTTPS" once the certificate is issued. (Geolocation for the fan locator needs HTTPS.)
 

@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>BoxFanFan — Jim's Box Fan Fan Club</title>
-  <meta name="description" content="The world's #1 (and only) fan club for one man's box fan. Featuring a box fan sound machine that keeps running when your phone is locked.">
+  <title>OnlyBoxFan — Exclusive Content for Jim</title>
+  <meta name="description" content="Exclusive box fan content for one very specific subscriber. Featuring a box fan sound machine that keeps running when your phone is locked.">
   <meta name="theme-color" content="#0e1828">
-  <meta property="og:title" content="BoxFanFan.com">
+  <meta property="og:title" content="OnlyBoxFan.com">
   <meta property="og:description" content="Jim can't sleep without his box fan. Now neither can you.">
   <meta property="og:image" content="img/og.png">
   <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -14,7 +14,7 @@
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="BoxFanFan">
+  <meta name="apple-mobile-web-app-title" content="OnlyBoxFan">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,900&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -24,9 +24,9 @@
   <a class="skip" href="#machine">Skip to the fan</a>
 
   <header class="topbar">
-    <a class="logo" href="#top" aria-label="BoxFanFan home">
+    <a class="logo" href="#top" aria-label="OnlyBoxFan home">
       <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#mini-fan"/></svg>
-      <span>BoxFan<em>Fan</em></span>
+      <span>Only<em>BoxFan</em></span>
     </a>
     <nav aria-label="Sections">
       <a href="#facts">Facts</a>
@@ -40,7 +40,7 @@
     <!-- ============ HERO + SOUND MACHINE ============ -->
     <section class="hero" id="machine">
       <div class="hero-copy">
-        <p class="kicker">The official fan club of one man's box fan</p>
+        <p class="kicker">Exclusive content for one very specific fan</p>
         <h1>Jim can't sleep without his box fan.<br><span>Now neither can you.</span></h1>
         <p class="lede">A 20-inch, three-speed, zero-features sound machine, lovingly recreated for the web. Turn the dial, lock your phone, and drift off like a man who has packed an appliance in his carry-on.</p>
       </div>
@@ -137,7 +137,7 @@
             <button role="radio" data-speed="off" aria-checked="true">Off</button>
             <button role="radio" data-speed="low" aria-checked="false">1<small>Low</small></button>
             <button role="radio" data-speed="medium" aria-checked="false">2<small>Med</small></button>
-            <button role="radio" data-speed="high" aria-checked="false">3<small>High</small></button>
+            <button role="radio" data-speed="high" aria-checked="false">3<small>High 🔓</small></button>
           </div>
 
           <p class="status" id="status" aria-live="polite">Fan is off. Jim is awake. Somewhere, he is uneasy.</p>
@@ -163,6 +163,25 @@
         </div>
       </div>
       <audio id="audio" loop preload="none" playsinline></audio>
+    </section>
+
+    <!-- ============ CREATOR PROFILE ============ -->
+    <section class="profile" aria-label="Creator profile">
+      <div class="profile-card">
+        <div class="avatar" aria-hidden="true"><svg viewBox="0 0 32 32"><use href="#mini-fan"/></svg></div>
+        <div class="profile-id">
+          <h2>Jim's Box Fan <span class="verified" title="Verified">✓</span></h2>
+          <p class="handle">@jimsboxfan · Available now · Always on</p>
+        </div>
+        <ul class="profile-stats">
+          <li><strong>1</strong> post <small>(it's a fan)</small></li>
+          <li><strong>3</strong> speeds</li>
+          <li><strong>1</strong> subscriber</li>
+        </ul>
+        <p class="bio">20″. Three-speed. Unapologetically beige. I go wherever Jim goes, and I do it on HIGH. Strictly white noise content. 🔒 Exclusive Speed 3 unlocked for subscribers.</p>
+        <button class="btn sub-btn" id="subBtn" aria-pressed="false">Subscribe · $0.00/month</button>
+        <p class="sub-note" id="subNote" aria-live="polite">Jim already pays in electricity.</p>
+      </div>
     </section>
 
     <!-- ============ TESTIMONIALS ============ -->
@@ -332,8 +351,8 @@
   </main>
 
   <footer class="footer">
-    <p><strong>BoxFanFan.com</strong> · Est. for Jim</p>
-    <p class="fine">Not affiliated with any fan manufacturer. Fan death not included. No box fans were left behind in the making of this website (citation needed).</p>
+    <p><strong>OnlyBoxFan.com</strong> · Exclusive content for Jim</p>
+    <p class="fine">Not affiliated with any fan manufacturer, or with any other site where people have fans. Fan death not included. No box fans were left behind in the making of this website (citation needed).</p>
   </footer>
 
   <script src="app.js"></script>
