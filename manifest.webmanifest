@@ -1,6 +1,6 @@
 {
-  "name": "OnlyBoxFan",
-  "short_name": "OnlyBoxFan",
+  "name": "BoxFanFan",
+  "short_name": "BoxFanFan",
   "description": "Jim's box fan, in your pocket.",
   "start_url": "./",
   "display": "standalone",
